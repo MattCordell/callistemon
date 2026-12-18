@@ -29,7 +29,7 @@ This is a demonstrator. No automated tests, no production hardening, synthetic d
 - **Hosting.** A static site on GitHub Pages inside the Callistemon repo (`.nojekyll` at the repo root, one folder per demonstrator). No server-side code.
 - **Stack.** Developer's choice. Prefer no build step (plain ES modules, optionally a small UI library from a CDN) to match the repo's existing layout. If a build step is used, serve the built output from this folder and do not change other demonstrators or existing repo workflows without agreement.
 - **FHIR version.** R4.
-- **FHIR server.** `https://server.callistemon.site/fhir`. It is a vanilla HAPI server with no profiles loaded and no SNOMED CT loaded. Do not rely on server-side validation, profile enforcement or terminology subsumption.
+- **FHIR server.** `https://server.callistemon.online/fhir`. It is a vanilla HAPI server with no profiles loaded and no SNOMED CT loaded. Do not rely on server-side validation, profile enforcement or terminology subsumption.
 - **Terminology server.** `https://tx.ontoserver.csiro.au/fhir`.
 - **SNOMED CT edition.** SNOMED CT-AU for all bindings: `http://snomed.info/sct/32506021000036107`. Use no version suffix, so the latest release is always targeted. Display the Australian preferred term returned by the server.
 - **Configuration.** Server URLs and edition live in one config module and can be overridden from a Settings panel at runtime.

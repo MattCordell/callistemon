@@ -296,7 +296,7 @@ async function decisionSupportPreHook(bundle) {
 
 function boot() {
   // ----- FHIR server base URL -----
-  state.FHIR_BASE = document.getElementById('fhir-base').value || 'https://server.callistemon.site/fhir';
+  state.FHIR_BASE = document.getElementById('fhir-base').value || 'https://server.callistemon.online/fhir';
 
   // ----- Auth + fetch monkey-patch -----
   initAuthFetch();

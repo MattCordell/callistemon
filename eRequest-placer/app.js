@@ -3,7 +3,7 @@
 
 (function() {
   // ----- FHIR server base URL -----
-  App.FHIR_BASE = document.getElementById('fhir-base').value || 'https://server.callistemon.site/fhir';
+  App.FHIR_BASE = document.getElementById('fhir-base').value || 'https://server.callistemon.online/fhir';
 
   // ----- Auth + fetch monkey-patch -----
   App.initAuthFetch();

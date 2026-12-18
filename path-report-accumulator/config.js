@@ -5,7 +5,7 @@
 
 export const CONFIG = {
   FHIR_SERVERS: [
-    'https://server.callistemon.site/fhir',
+    'https://server.callistemon.online/fhir',
     'https://server.fire.ly',
     'https://hapi.fhir.org/baseR4',
     'https://pyroserver.azurewebsites.net/pyro',
@@ -14,7 +14,7 @@ export const CONFIG = {
   ],
 
   FHIR: {
-    defaultBase: 'https://server.callistemon.site/fhir',
+    defaultBase: 'https://server.callistemon.online/fhir',
     timeout: 30000,
     retryCount: 3,
     retryDelayInitial: 1000,

@@ -2,7 +2,7 @@
 // overrides in localStorage. No terminology content belongs in this file.
 
 export const DEFAULTS = Object.freeze({
-  FHIR_BASE: 'https://server.callistemon.site/fhir',
+  FHIR_BASE: 'https://server.callistemon.online/fhir',
   TX_BASE: 'https://tx.ontoserver.csiro.au/fhir',
   SNOMED_SYSTEM: 'http://snomed.info/sct',
   // SNOMED CT-AU edition, no version suffix, so the latest release is used.
