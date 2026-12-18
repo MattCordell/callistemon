@@ -32,6 +32,7 @@
 
 const LOINC = 'http://loinc.org';
 // Placeholder system for local codes until real ones are agreed.
+// Canonical identifier, not an endpoint. Keep on callistemon.site even though the domain has lapsed.
 const LOCAL = 'https://callistemon.site/fhir/CodeSystem/mh-assessment';
 const V3_ROLE = 'http://terminology.hl7.org/CodeSystem/v3-RoleCode';
 const COND_CLINICAL = 'http://terminology.hl7.org/CodeSystem/condition-clinical';
@@ -94,6 +95,7 @@ export const DEFINITION = {
 
   // Canonical URL of the generated Questionnaire (FR-12). The QuestionnaireResponse
   // references it. Bump questionnaireVersion when the fields change.
+  // Canonical identifier, not an endpoint. Keep on callistemon.site even though the domain has lapsed.
   questionnaireUrl: 'https://callistemon.site/fhir/Questionnaire/mhaod-assessment',
   questionnaireVersion: '0.1.0',
 
