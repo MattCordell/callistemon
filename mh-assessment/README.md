@@ -94,7 +94,7 @@ The comment at the top of the definition file lists the remaining optional prope
 ## FHIR output
 
 - **Transaction Bundle.** The Bundle holds a new Patient (if one was created), an Encounter, a QuestionnaireResponse, and the extracted resources. These are Observations, Conditions, a FamilyMemberHistory, MedicationStatements and AllergyIntolerances. SPEC.md section 7 and Appendix A give the full mapping.
-- **Server.** The Bundle is posted to `https://server.callistemon.site/fhir`, a plain HAPI R4 server with no profiles and no SNOMED CT loaded. Resources are shaped to AU Core where a profile exists, but they make no profile claims.
+- **Server.** The Bundle is posted to `https://server.callistemon.online/fhir`, a plain HAPI R4 server with no profiles and no SNOMED CT loaded. Resources are shaped to AU Core where a profile exists, but they make no profile claims.
 - **Questionnaire.** **Download Questionnaire** generates a FHIR Questionnaire from the definition file. It has one group per tab and one item per field. Each item's `code` is the observable, and its `answerValueSet` is the implicit ECL value set URL. Its canonical URL is `https://callistemon.site/fhir/Questionnaire/mhaod-assessment`, which the QuestionnaireResponse references.
 
 ## ICD-11 unreviewed display

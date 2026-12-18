@@ -8,7 +8,7 @@
 
 ## Context
 
-The callistemon repo hosts a suite of static, GitHub-Pages-deployed FHIR demo apps under `https://mattcordell.github.io/callistemon/` (the unrelated `callistemon.site` referenced in module configs is the FHIR server backend, not the Pages site). The flagship [eRequest-placer/](../eRequest-placer/) lets a clinician build an AU eRequesting FHIR Transaction Bundle (Patient + Encounter + group Task + per-test Task + ServiceRequests + optional pregnancy Observation) and POST it to a configurable FHIR server.
+The callistemon repo hosts a suite of static, GitHub-Pages-deployed FHIR demo apps under `https://mattcordell.github.io/callistemon/` (the unrelated `server.callistemon.online` referenced in module configs is the FHIR server backend, not the Pages site). The flagship [eRequest-placer/](../eRequest-placer/) lets a clinician build an AU eRequesting FHIR Transaction Bundle (Patient + Encounter + group Task + per-test Task + ServiceRequests + optional pregnancy Observation) and POST it to a configurable FHIR server.
 
 The product spec calls for a **sister app at [./](./) (`eRequest-placer-AI/`)** that retains every behaviour of the original and layers three AI enhancements on top:
 
